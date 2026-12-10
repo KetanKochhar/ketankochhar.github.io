@@ -26,6 +26,10 @@
     padding: 64px 0;
   }
 
+  #shell {
+    display: none;
+  }
+
   .mobile-toggle {
     display: inline-flex;
   }
