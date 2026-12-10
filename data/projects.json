@@ -1,0 +1,175 @@
+{
+  "github_username": "ketankochhar",
+  "featured_projects": [
+    {
+      "id": "kernal-module",
+      "name": "kernal-module",
+      "title": "Linux Kernel Module",
+      "category": "systems",
+      "featured": true,
+      "status": "Public Repository",
+      "language": "C",
+      "stack": ["C", "Linux Kernel", "Makefile", "Kernel Space"],
+      "short_description": "Low-level Linux kernel module exploring kernel-space execution, module initialization/cleanup lifecycles, and OS internals.",
+      "detail_url": "projects/kernal-module.html",
+      "repo_url": "https://github.com/ketankochhar/kernal-module",
+      "highlights": [
+        "Kernel module init and exit lifecycle hooks",
+        "Direct kernel-space logging and system inspection",
+        "Built with standard kbuild Makefile workflow"
+      ]
+    },
+    {
+      "id": "custom-vpn",
+      "name": "custom-vpn-research",
+      "title": "WireGuard-Inspired Custom VPN Research",
+      "category": "networking",
+      "featured": true,
+      "status": "College project R&D",
+      "language": "Python / C",
+      "stack": ["UDP", "TUN Interfaces", "XChaCha20-Poly1305", "Argon2", "Linux Networking"],
+      "short_description": "Independent VPN architecture research exploring TUN virtual interfaces, UDP encapsulation, modern AEAD cryptography, and split tunneling.",
+      "detail_url": "projects/custom-vpn.html",
+      "repo_url": "https://github.com/ketankochhar",
+      "highlights": [
+        "Explores TUN interface packet routing over UDP",
+        "Studies XChaCha20-Poly1305 & Argon2 key derivation",
+        "Investigates peer management and Zero Trust Network Access concepts"
+      ]
+    },
+    {
+      "id": "network-automation",
+      "name": "network-infra-automation",
+      "title": "Network Infrastructure Automation",
+      "category": "networking",
+      "featured": true,
+      "status": "Internship",
+      "language": "YAML / Python",
+      "stack": ["NetBox", "Ansible", "AWX", "Cisco", "Aruba", "HP Networking", "VLANs"],
+      "short_description": "Automated network inventory and multi-vendor switch/VLAN configuration workflows using NetBox as a source of truth with Ansible and AWX.",
+      "detail_url": "projects/network-automation.html",
+      "repo_url": "#",
+      "highlights": [
+        "Dynamic inventory integration with NetBox",
+        "Repeatable VLAN and port configuration playbooks",
+        "Multi-vendor support across Cisco, Aruba, and HP devices"
+      ]
+    },
+    {
+      "id": "canteen-webapp",
+      "name": "CanteenWebapp",
+      "title": "Canteen Management Web App",
+      "category": "web",
+      "featured": true,
+      "status": "Public Repository",
+      "language": "JavaScript",
+      "stack": ["Node.js", "Express.js", "EJS", "SQLite", "HTML/CSS"],
+      "short_description": "College-focused canteen management system with digital menu display, order placement, and automated billing backed by SQLite.",
+      "detail_url": "projects/canteen-webapp.html",
+      "repo_url": "https://github.com/ketankochhar/CanteenWebapp",
+      "highlights": [
+        "Server-rendered EJS views with Express routing",
+        "Persistent SQLite storage for menu and orders",
+        "Streamlined order placement and billing flow"
+      ]
+    },
+    {
+      "id": "sqli-vuln-app",
+      "name": "sql-injection-app",
+      "title": "SQL Injection Vulnerability App",
+      "category": "security",
+      "featured": false,
+      "status": "Published Portfolio Project",
+      "language": "Web Security",
+      "stack": ["Web Security", "SQL Injection", "Secure Coding"],
+      "short_description": "Intentionally vulnerable training application built to demonstrate SQL injection attack vectors and parameterized query defenses.",
+      "detail_url": "projects/additional-projects.html#sqli-app",
+      "repo_url": "https://github.com/ketankochhar",
+      "highlights": [
+        "Demonstrates unsafe string concatenation flaws",
+        "Side-by-side remediation with prepared statements",
+        "Educational sandbox for OWASP Top 10 concepts"
+      ]
+    },
+    {
+      "id": "arduino-robot",
+      "name": "arduino-robot",
+      "title": "Arduino Autonomous Robot",
+      "category": "systems",
+      "featured": false,
+      "status": "Published Portfolio Project",
+      "language": "C++",
+      "stack": ["Arduino", "C++", "Embedded Sensors", "Motor Control"],
+      "short_description": "Embedded robotics build integrating ultrasonic/obstacle sensors and motor driver control logic on an Arduino microcontroller.",
+      "detail_url": "projects/additional-projects.html#arduino-robot",
+      "repo_url": "https://github.com/ketankochhar",
+      "highlights": [
+        "Real-time sensor polling and obstacle avoidance",
+        "PWM motor speed and direction control",
+        "Hands-on hardware-software integration"
+      ]
+    }
+  ],
+  "fallback_github_repos": [
+    {
+      "name": "kernal-module",
+      "description": "Linux Kernel Module exploring kernel-space programming and module lifecycles.",
+      "language": "C",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": ["linux", "kernel-module", "c"],
+      "updated_at": "2025-08-14T10:00:00Z",
+      "html_url": "https://github.com/ketankochhar/kernal-module"
+    },
+    {
+      "name": "CanteenWebapp",
+      "description": "College-focused canteen management system built with Node.js, Express, EJS, and SQLite.",
+      "language": "JavaScript",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "topics": ["nodejs", "express", "ejs", "sqlite"],
+      "updated_at": "2025-05-20T10:00:00Z",
+      "html_url": "https://github.com/ketankochhar/CanteenWebapp"
+    },
+    {
+      "name": "Ai-video-trimmer",
+      "description": "AI-assisted video trimming tool using Python and OpenCV for highlight detection.",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": ["python", "opencv", "video-processing"],
+      "updated_at": "2025-03-11T10:00:00Z",
+      "html_url": "https://github.com/ketankochhar/Ai-video-trimmer"
+    },
+    {
+      "name": "bill-generator",
+      "description": "Automated bill and invoice generator web utility.",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": ["javascript", "billing", "web"],
+      "updated_at": "2025-02-02T10:00:00Z",
+      "html_url": "https://github.com/ketankochhar/bill-generator"
+    },
+    {
+      "name": "jarvis",
+      "description": "Python voice assistant for local system automation and command execution.",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": ["python", "voice-assistant", "automation"],
+      "updated_at": "2024-11-18T10:00:00Z",
+      "html_url": "https://github.com/ketankochhar/jarvis"
+    },
+    {
+      "name": "designer-portfolio",
+      "description": "Responsive personal portfolio website implementation.",
+      "language": "HTML",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": ["portfolio", "html", "css"],
+      "updated_at": "2024-09-05T10:00:00Z",
+      "html_url": "https://github.com/ketankochhar/designer-portfolio"
+    }
+  ]
+}

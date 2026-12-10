@@ -1,0 +1,300 @@
+/* ==========================================================================
+   KETAN.DEV — Terminal Components, OS Boot Sequence & Command Drawer
+   ========================================================================== */
+
+/* Blinking Cursor */
+.cursor-blink {
+  display: inline-block;
+  width: 9px;
+  height: 1.05em;
+  background: var(--accent-primary);
+  vertical-align: text-bottom;
+  margin-left: 4px;
+  animation: blink-cursor 1.05s steps(2, start) infinite;
+}
+
+@keyframes blink-cursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ==========================================================================
+   OS / Terminal Boot Sequence Overlay
+   ========================================================================== */
+.boot-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #060908;
+  color: #E8F2EC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: var(--font-mono);
+  transition: opacity 420ms ease, visibility 420ms ease;
+}
+
+.boot-overlay.boot-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.boot-window {
+  width: 100%;
+  max-width: 720px;
+  background: #0B100E;
+  border: 1px solid rgba(85, 230, 154, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.75), 0 0 36px rgba(85, 230, 154, 0.08);
+  overflow: hidden;
+}
+
+.boot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #101815;
+  border-bottom: 1px solid rgba(85, 230, 154, 0.16);
+  font-size: 0.78rem;
+  color: #98AAA0;
+}
+
+.boot-skip-btn {
+  background: rgba(85, 230, 154, 0.12);
+  border: 1px solid rgba(85, 230, 154, 0.3);
+  color: #55E69A;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 150ms ease;
+}
+
+.boot-skip-btn:hover {
+  background: rgba(85, 230, 154, 0.24);
+}
+
+.boot-body {
+  padding: 20px 22px;
+  min-height: 290px;
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.boot-line {
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(4px);
+  animation: boot-line-in 180ms ease forwards;
+}
+
+@keyframes boot-line-in {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.boot-tag-ok {
+  color: #55E69A;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.boot-tag-info {
+  color: #69C8C1;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.boot-progress-wrap {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(152, 170, 160, 0.18);
+}
+
+.boot-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #98AAA0;
+  margin-bottom: 6px;
+}
+
+.boot-progress-bar {
+  height: 5px;
+  width: 100%;
+  background: #131D19;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.boot-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #55E69A, #69C8C1);
+  transition: width 160ms ease;
+}
+
+/* ==========================================================================
+   Inline Interactive Terminal Widget
+   ========================================================================== */
+.terminal-shell {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  font-family: var(--font-mono);
+}
+
+.terminal-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.terminal-title {
+  color: var(--text-secondary);
+}
+
+.terminal-output {
+  padding: 18px 20px;
+  max-height: 360px;
+  overflow-y: auto;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  display: grid;
+  gap: 10px;
+}
+
+.terminal-output::-webkit-scrollbar {
+  width: 6px;
+}
+
+.terminal-output::-webkit-scrollbar-thumb {
+  background: var(--border-accent);
+  border-radius: 3px;
+}
+
+.term-entry {
+  display: grid;
+  gap: 4px;
+}
+
+.term-cmd-line {
+  display: flex;
+  gap: 8px;
+  color: var(--text-primary);
+}
+
+.term-prompt {
+  color: var(--accent-primary);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.term-response {
+  color: var(--text-secondary);
+  padding-left: 2px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.term-response a {
+  color: var(--accent-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.term-response strong {
+  color: var(--text-primary);
+}
+
+.term-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--border-subtle);
+  background: rgba(8, 11, 10, 0.35);
+}
+
+[data-theme="light"] .term-input-row {
+  background: rgba(235, 241, 237, 0.65);
+}
+
+.term-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  outline: none;
+}
+
+.term-input::placeholder {
+  color: var(--text-muted);
+}
+
+.term-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 20px 14px;
+  border-top: 1px dashed var(--border-subtle);
+  background: var(--bg-secondary);
+}
+
+.term-chip {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent-primary);
+  background: var(--accent-dim);
+  border: 1px solid var(--border-accent);
+  padding: 3px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.term-chip:hover {
+  background: rgba(85, 230, 154, 0.22);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Global Command Drawer (Ctrl+K / >_ button)
+   ========================================================================== */
+.term-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background: rgba(4, 7, 6, 0.78);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.term-modal-backdrop.open {
+  display: flex;
+}
+
+.term-modal {
+  width: 100%;
+  max-width: 780px;
+}
+
+.term-modal .terminal-output {
+  max-height: 420px;
+}

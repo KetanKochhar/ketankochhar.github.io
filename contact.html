@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Ketan Kochhar</title>
+  <meta name="description" content="Contact Ketan Kochhar via email (gmketan@gmail.com), GitHub, LinkedIn, or TryHackMe." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/terminal.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-logo"><span class="brand-dot pulse-dot"></span><span>KETAN.DEV</span></a>
+      <nav class="nav-links" data-nav-links aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./projects.html" class="nav-link">Projects</a>
+        <a href="./experience.html" class="nav-link">Experience</a>
+        <a href="./skills.html" class="nav-link">Skills</a>
+        <a href="./achievements.html" class="nav-link">Achievements</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-open-terminal>&gt;_ Shell</button>
+        <button type="button" class="icon-btn" data-theme-toggle>☾ DARK</button>
+        <button type="button" class="icon-btn mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> ./contact --open-channel</div>
+        <h1>Get in Touch</h1>
+        <p class="section-subtitle">Reach out directly via email or connect on GitHub, LinkedIn, and TryHackMe. The contact form validates inputs and opens your default mail client via mailto.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
+        <!-- Terminal-style Contact Channels -->
+        <div class="status-panel reveal">
+          <div class="panel-header">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <span>channels.sh</span>
+          </div>
+          <div class="status-body">
+            <div class="status-row">
+              <span class="status-key">Direct Email</span>
+              <div class="flex-between mt-1">
+                <a href="mailto:gmketan@gmail.com" class="mono">gmketan@gmail.com</a>
+                <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">Copy Email</button>
+              </div>
+              <span id="copy-status" class="mono" style="font-size:0.75rem; color:var(--accent-primary); min-height:18px;"></span>
+            </div>
+            <div class="status-row">
+              <span class="status-key">GitHub</span>
+              <a href="https://github.com/ketankochhar" target="_blank" rel="noopener" class="mono">https://github.com/ketankochhar ↗</a>
+            </div>
+            <div class="status-row">
+              <span class="status-key">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/ketan-kochhar-0a9582324/" target="_blank" rel="noopener" class="mono">linkedin.com/in/ketan-kochhar-0a9582324 ↗</a>
+            </div>
+            <div class="status-row">
+              <span class="status-key">TryHackMe</span>
+              <a href="https://tryhackme.com/p/KetanKochhar" target="_blank" rel="noopener" class="mono">https://tryhackme.com/p/KetanKochhar ↗</a>
+            </div>
+            <div class="status-row">
+              <span class="status-key">Location</span>
+              <span class="status-val">Ahmedabad, Gujarat, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Static Mailto-Fallback Contact Form -->
+        <div class="card reveal reveal-delay-1">
+          <div class="card-meta">
+            <span class="tag tag-green">COMPOSE MESSAGE</span>
+            <span>mailto fallback</span>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" class="form-control" placeholder="Role / Collaboration / Inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" class="form-control" placeholder="Write your message..." required></textarea>
+            </div>
+            <div id="form-feedback" class="mono mb-2" style="font-size:0.82rem; min-height:20px;"></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Open in Mail Client →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Ketan Kochhar · gmketan@gmail.com</span>
+        <span><a href="./index.html">Back to Home →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+  <script type="module">
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyStatus = document.getElementById('copy-status');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('gmketan@gmail.com');
+          copyStatus.textContent = '[OK] Copied gmketan@gmail.com to clipboard.';
+        } catch (_) {
+          copyStatus.textContent = 'Email: gmketan@gmail.com';
+        }
+      });
+    }
+
+    const form = document.getElementById('contact-form');
+    const feedback = document.getElementById('form-feedback');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value.trim();
+        const message = document.getElementById('contact-message').value.trim();
+
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!name || !emailOk || !subject || !message) {
+          feedback.style.color = 'var(--status-err)';
+          feedback.textContent = '[ERR] Please fill all fields with a valid email address.';
+          return;
+        }
+
+        const body = `From: ${name} (${email})\n\n${message}`;
+        const mailto = `mailto:gmketan@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        feedback.style.color = 'var(--accent-primary)';
+        feedback.textContent = '[OK] Opening your default email client...';
+        window.location.href = mailto;
+      });
+    }
+  </script>
+</body>
+</html>

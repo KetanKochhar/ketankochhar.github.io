@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Ketan Kochhar</title>
+  <meta name="description" content="Biography, academic background (CGPA 9.19 at Silver Oak University), technical interests, and cybersecurity engineering vision of Ketan Kochhar." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/terminal.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-logo"><span class="brand-dot pulse-dot"></span><span>KETAN.DEV</span></a>
+      <nav class="nav-links" data-nav-links aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./projects.html" class="nav-link">Projects</a>
+        <a href="./experience.html" class="nav-link">Experience</a>
+        <a href="./skills.html" class="nav-link">Skills</a>
+        <a href="./achievements.html" class="nav-link">Achievements</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-open-terminal>&gt;_ Shell</button>
+        <button type="button" class="icon-btn" data-theme-toggle>☾ DARK</button>
+        <button type="button" class="icon-btn mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> cat ./about/biography.md</div>
+        <h1>About Ketan Kochhar</h1>
+        <p class="section-subtitle">Computer Science &amp; Cyber Security undergraduate focused on understanding how systems work beneath the surface and engineering practical, secure infrastructure.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
+        <div class="reveal">
+          <h2>Engineering Philosophy &amp; Background</h2>
+          <p class="mt-2">
+            I am an undergraduate student pursuing a <strong>B.Tech in Computer Science and Engineering (Cyber Security)</strong> at <strong>Silver Oak University</strong> in Ahmedabad, Gujarat, India, maintaining a <strong>CGPA of 9.19</strong>.
+          </p>
+          <p class="mt-2">
+            My interest in cybersecurity started from curiosity about how operating systems, networks, and applications behave internally. Rather than treating tools as black boxes, I prefer building foundational prototypes—writing Linux kernel modules in C, experimenting with TUN interfaces and WireGuard-inspired VPN protocols, automating multi-vendor switch configurations with NetBox and Ansible, and testing web security flaws firsthand.
+          </p>
+          <p class="mt-2">
+            My long-term vision is straightforward: <strong>"To contribute towards building a safer and more secure internet."</strong>
+          </p>
+
+          <div class="card mt-3" style="border-color: var(--border-accent);">
+            <div class="card-meta">
+              <span class="tag tag-green">LONG-TERM VISION</span>
+              <span>mission.txt</span>
+            </div>
+            <p style="color: var(--text-primary); font-style: italic;">
+              "To contribute towards building a safer and more secure internet through practical systems engineering, network security research, and disciplined software development."
+            </p>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1" style="display:grid; gap:24px;">
+          <div class="status-panel">
+            <div class="panel-header">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <span>education.json</span>
+            </div>
+            <div class="status-body">
+              <div class="status-row">
+                <span class="status-key">Degree</span>
+                <span class="status-val">B.Tech in Computer Science &amp; Engineering (Cyber Security)</span>
+              </div>
+              <div class="status-row">
+                <span class="status-key">University</span>
+                <span class="status-val">Silver Oak University, Ahmedabad, Gujarat, India</span>
+              </div>
+              <div class="status-row">
+                <span class="status-key">Academic Status</span>
+                <span class="status-val">Undergraduate Student · CGPA: 9.19</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-meta">
+              <span class="tag tag-green">TECHNICAL INTERESTS</span>
+              <span>focus_areas</span>
+            </div>
+            <h3>Core Domains</h3>
+            <div class="tag-list">
+              <span class="tag">Cybersecurity</span>
+              <span class="tag">Network Security</span>
+              <span class="tag">Ethical Hacking</span>
+              <span class="tag">Penetration Testing</span>
+              <span class="tag">Vulnerability Assessment</span>
+              <span class="tag">Security Operations</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Infrastructure Automation</span>
+              <span class="tag">Software Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Ketan Kochhar · gmketan@gmail.com</span>
+        <span><a href="./experience.html">Next: Experience →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

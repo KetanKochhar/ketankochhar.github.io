@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Route Not Found | Ketan Kochhar</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/terminal.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <main class="section" style="min-height:100vh; display:flex; align-items:center;">
+    <div class="container" style="max-width:680px;">
+      <div class="terminal-shell">
+        <div class="terminal-topbar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <span class="terminal-title">404 — ENOENT</span>
+        </div>
+        <div class="terminal-output">
+          <div class="term-entry">
+            <div class="term-cmd-line"><span class="term-prompt">root@ketan:~$</span><span>cd /requested-route</span></div>
+            <div class="term-response" style="color:var(--status-err);">bash: cd: /requested-route: No such file or directory (HTTP 404)</div>
+          </div>
+          <div class="term-entry">
+            <div class="term-response">The page you are looking for does not exist or has been moved. Return to a verified route:</div>
+          </div>
+        </div>
+        <div class="term-suggestions">
+          <a href="./index.html" class="btn btn-primary btn-sm">cd ~/home</a>
+          <a href="./projects.html" class="btn btn-secondary btn-sm">cd ~/projects</a>
+          <a href="./experience.html" class="btn btn-ghost btn-sm">cd ~/experience</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

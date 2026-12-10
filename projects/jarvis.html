@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jarvis Voice Assistant | Ketan Kochhar</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/terminal.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo"><span class="brand-dot pulse-dot"></span><span>KETAN.DEV</span></a>
+      <nav class="nav-links" data-nav-links aria-label="Primary navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../about.html" class="nav-link">About</a>
+        <a href="../projects.html" class="nav-link">Projects</a>
+        <a href="../experience.html" class="nav-link">Experience</a>
+        <a href="../skills.html" class="nav-link">Skills</a>
+        <a href="../achievements.html" class="nav-link">Achievements</a>
+        <a href="../contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-open-terminal>&gt;_ Shell</button>
+        <button type="button" class="icon-btn" data-theme-toggle>☾ DARK</button>
+        <button type="button" class="icon-btn mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="terminal-label"><span class="prompt-user">root@project:~$</span> cat README.md</div>
+        <h1>Jarvis — Python Voice Assistant</h1>
+        <p class="section-subtitle">Custom-built Python virtual assistant that listens to voice commands, executes local system tasks, and provides spoken feedback.</p>
+        <div class="hero-actions mt-3" style="margin-bottom:0;">
+          <a href="https://github.com/ketankochhar/jarvis" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View on GitHub ↗</a>
+          <a href="../projects.html" class="btn btn-ghost btn-sm">← All Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-layout">
+        <div>
+          <div class="case-section">
+            <h2>Overview &amp; Architecture</h2>
+            <p class="mt-1"><strong>Jarvis</strong> automates routine desktop tasks using Python speech-recognition and text-to-speech libraries, mapping spoken intents to OS commands, web lookups, and utility actions.</p>
+            <div class="arch-box mt-2">[Microphone Audio] -> [Speech-to-Text] -> [Intent Router] -> [OS Task / TTS Reply]</div>
+          </div>
+          <div class="case-section">
+            <h2>Challenges &amp; Lessons Learned</h2>
+            <ul class="case-list">
+              <li>Handling ambient microphone noise and ambiguous phrasing required clean fallback prompts.</li>
+              <li>Built modular command handlers so new automation actions can be registered without rewriting core audio loops.</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="status-panel">
+          <div class="panel-header"><div class="window-dots"><span></span><span></span><span></span></div><span>metadata.json</span></div>
+          <div class="status-body">
+            <div class="status-row"><span class="status-key">Repository</span><a href="https://github.com/ketankochhar/jarvis" target="_blank" rel="noopener" class="mono">ketankochhar/jarvis ↗</a></div>
+            <div class="status-row"><span class="status-key">Stack</span><div class="tag-list" style="margin-top:4px;"><span class="tag tag-green">Python</span><span class="tag">Speech Recognition</span><span class="tag">Automation</span></div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom"><span>© 2026 Ketan Kochhar</span><span><a href="../projects.html">← Back to Projects</a></span></div></div></footer>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">↑</button>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

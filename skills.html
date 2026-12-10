@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | Ketan Kochhar</title>
+  <meta name="description" content="Categorized technical skills of Ketan Kochhar across Programming, Cybersecurity, Networking, Infrastructure &amp; DevOps, and Software Development." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/terminal.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-logo"><span class="brand-dot pulse-dot"></span><span>KETAN.DEV</span></a>
+      <nav class="nav-links" data-nav-links aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./projects.html" class="nav-link">Projects</a>
+        <a href="./experience.html" class="nav-link">Experience</a>
+        <a href="./skills.html" class="nav-link">Skills</a>
+        <a href="./achievements.html" class="nav-link">Achievements</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-open-terminal>&gt;_ Shell</button>
+        <button type="button" class="icon-btn" data-theme-toggle>☾ DARK</button>
+        <button type="button" class="icon-btn mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> cat ./skills/matrix.json</div>
+        <h1>Technical Skills</h1>
+        <p class="section-subtitle">Grounded capabilities backed by coursework, lab environments, and hands-on engineering builds—organized by domain without arbitrary percentage bars.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter skill categories">
+          <button type="button" class="filter-btn active" data-skill-filter="all">All Categories</button>
+          <button type="button" class="filter-btn" data-skill-filter="programming">Programming</button>
+          <button type="button" class="filter-btn" data-skill-filter="cybersecurity">Cybersecurity</button>
+          <button type="button" class="filter-btn" data-skill-filter="networking">Networking</button>
+          <button type="button" class="filter-btn" data-skill-filter="infra">Infrastructure &amp; DevOps</button>
+          <button type="button" class="filter-btn" data-skill-filter="development">Development</button>
+        </div>
+
+        <div class="grid-2" id="skills-grid">
+          <article class="card reveal" data-skill-cat="programming">
+            <div class="card-meta">
+              <span class="tag tag-green">01 // PROGRAMMING</span>
+              <span>languages</span>
+            </div>
+            <h3>Programming Languages</h3>
+            <p class="mt-1">Used across systems programming, security automation, web backends, and embedded builds.</p>
+            <div class="tag-list">
+              <span class="tag tag-green">Python</span>
+              <span class="tag tag-green">JavaScript (ES6+)</span>
+              <span class="tag">Java</span>
+              <span class="tag">C / C++ (Kernel &amp; Arduino)</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-skill-cat="cybersecurity">
+            <div class="card-meta">
+              <span class="tag tag-green">02 // CYBERSECURITY</span>
+              <span>offense &amp; defense</span>
+            </div>
+            <h3>Cybersecurity</h3>
+            <p class="mt-1">Reconnaissance, vulnerability discovery, web exploitation fundamentals, and defensive remediation.</p>
+            <div class="tag-list">
+              <span class="tag tag-green">Ethical Hacking</span>
+              <span class="tag tag-green">Nmap</span>
+              <span class="tag">Vulnerability Assessment</span>
+              <span class="tag">Network Security</span>
+              <span class="tag">Web Application Security</span>
+              <span class="tag">SQL Injection Testing</span>
+              <span class="tag">Security Fundamentals</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-skill-cat="networking">
+            <div class="card-meta">
+              <span class="tag tag-green">03 // NETWORKING</span>
+              <span>protocols &amp; tunnels</span>
+            </div>
+            <h3>Networking</h3>
+            <p class="mt-1">Core protocol mechanics, enterprise switching, Linux packet forwarding, and encrypted tunnels.</p>
+            <div class="tag-list">
+              <span class="tag tag-green">TCP/IP</span>
+              <span class="tag tag-green">DNS &amp; DHCP</span>
+              <span class="tag">VLANs</span>
+              <span class="tag">Routing &amp; Switching</span>
+              <span class="tag">VPN Architecture</span>
+              <span class="tag">Linux Networking</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-skill-cat="infra">
+            <div class="card-meta">
+              <span class="tag tag-green">04 // INFRA &amp; DEVOPS</span>
+              <span>automation</span>
+            </div>
+            <h3>Infrastructure &amp; DevOps</h3>
+            <p class="mt-1">Configuration management, network source-of-truth tooling, containerization, and version control.</p>
+            <div class="tag-list">
+              <span class="tag tag-green">Linux</span>
+              <span class="tag tag-green">Docker</span>
+              <span class="tag">Ansible</span>
+              <span class="tag">AWX</span>
+              <span class="tag">NetBox</span>
+              <span class="tag">Git &amp; GitHub</span>
+            </div>
+          </article>
+
+          <article class="card reveal" data-skill-cat="development">
+            <div class="card-meta">
+              <span class="tag tag-green">05 // DEVELOPMENT</span>
+              <span>web &amp; databases</span>
+            </div>
+            <h3>Software &amp; Web Development</h3>
+            <p class="mt-1">Full-stack web applications, server-side templates, lightweight databases, and static frontends.</p>
+            <div class="tag-list">
+              <span class="tag tag-green">Node.js</span>
+              <span class="tag tag-green">Express.js</span>
+              <span class="tag">EJS</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">Vanilla JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Ketan Kochhar · Skill Matrix</span>
+        <span><a href="./achievements.html">Next: Achievements →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+  <script type="module">
+    const btns = document.querySelectorAll('[data-skill-filter]');
+    const cards = document.querySelectorAll('[data-skill-cat]');
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-skill-filter');
+        btns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        cards.forEach((c) => {
+          c.style.display = filter === 'all' || c.getAttribute('data-skill-cat') === filter ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

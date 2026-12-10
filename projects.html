@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Ketan Kochhar</title>
+  <meta name="description" content="Explore Ketan Kochhar's cybersecurity, Linux kernel, VPN research, network automation, and software engineering projects plus live GitHub repositories." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/terminal.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-logo"><span class="brand-dot pulse-dot"></span><span>KETAN.DEV</span></a>
+      <nav class="nav-links" data-nav-links aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./projects.html" class="nav-link">Projects</a>
+        <a href="./experience.html" class="nav-link">Experience</a>
+        <a href="./skills.html" class="nav-link">Skills</a>
+        <a href="./achievements.html" class="nav-link">Achievements</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-open-terminal>&gt;_ Shell</button>
+        <button type="button" class="icon-btn" data-theme-toggle>☾ DARK</button>
+        <button type="button" class="icon-btn mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> ls -la ./projects --all</div>
+        <h1>Projects &amp; Technical Case Studies</h1>
+        <p class="section-subtitle">Curated engineering case studies, independent security &amp; networking R&amp;D, and live public repositories fetched from GitHub.</p>
+        <!-- <div id="projects-3d-topology" style="width:100%; height:220px; margin-top:24px; border:1px solid var(--border-subtle); border-radius:var(--radius-md); overflow:hidden;"></div> -->
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn active" data-project-filter="all">All</button>
+          <button type="button" class="filter-btn" data-project-filter="networking">Networking &amp; VPN</button>
+          <button type="button" class="filter-btn" data-project-filter="security">Cybersecurity</button>
+          <button type="button" class="filter-btn" data-project-filter="systems">Systems &amp; Embedded</button>
+          <button type="button" class="filter-btn" data-project-filter="web">Web &amp; Utilities</button>
+          <button type="button" class="filter-btn" data-project-filter="automation">AI &amp; Automation</button>
+        </div>
+
+        <div id="curated-projects-grid" class="grid-3">
+          <p class="mono">Loading projects catalog...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-compact">
+      <div class="container">
+        <div class="section-header">
+          <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> curl -s api.github.com/users/ketankochhar/repos</div>
+          <h2>Public GitHub Directory</h2>
+          <p id="github-api-status" class="mono mt-1" style="font-size:0.84rem; color:var(--accent-primary);">Initializing GitHub API client...</p>
+        </div>
+
+        <div id="github-repos-grid" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Ketan Kochhar · <a href="https://github.com/ketankochhar" target="_blank" rel="noopener">github.com/ketankochhar</a></span>
+        <span><a href="./experience.html">Next: Experience →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/three/network-visualization.js"></script>
+</body>
+</html>

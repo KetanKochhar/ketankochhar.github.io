@@ -1,170 +1,322 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ketan Kochhar's portfolio covering cybersecurity, networking, Linux, automation and software projects.">
-    <title>Ketan Kochhar - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/feather-icons"></script>
-    <meta name="google-site-verification" content="VHwTeKI1jiJC3LcwgYsxtZfRQ28RDzUyVQ7JhzXwgag" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ketan Kochhar | Cybersecurity &amp; Network Security Portfolio</title>
+  <meta name="description" content="Ketan Kochhar — B.Tech CSE (Cyber Security) undergraduate at Silver Oak University &amp; Past Intern at IIT Hyderabad CCS. Explore network security, Linux, VPN R&amp;D, and software projects." />
+  <meta property="og:title" content="Ketan Kochhar | Cybersecurity &amp; Network Security Portfolio" />
+  <meta property="og:description" content="Cybersecurity &amp; Network Security Enthusiast. IIT Hyderabad CCS Past Intern, 1st Place IIT Hyderabad 5G Security Bootcamp." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/terminal.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
 </head>
-<body class="dark-mode">
-    <nav>
-        <div class="container nav-container">
-            <h1 class="logo">KK</h1>
-            <div class="nav-right">
-                <button id="theme-toggle" aria-label="Toggle theme">
-                    <i data-feather="moon"></i>
-                </button>
-                <button class="menu-toggle" aria-label="Toggle menu">
-                    <i data-feather="menu"></i>
-                </button>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
 
-    <header id="about">
-        <div class="container">
-            <h1>Ketan Kochhar</h1>
-            <h2>B.Tech Student & Cybersecurity Enthusiast</h2>
-            <p>I'm a B.Tech student at Silver Oak University, passionate about tech and innovation. I love building hands-on projects around cybersecurity, automation, and web development. I've completed the CEH (Certified Ethical Hacker) beginner level and my long-term vision is to help build a safer, more secure internet for everyone.</p>
+  <!-- OS / Terminal Boot Sequence Overlay -->
+  <div id="boot-overlay" class="boot-overlay" role="dialog" aria-label="System boot sequence">
+    <div class="boot-window">
+      <div class="boot-header">
+        <div class="window-dots"><span></span><span></span><span></span></div>
+        <span>ketan-os — systemd-init</span>
+        <button type="button" class="boot-skip-btn" data-boot-skip>Skip [ESC]</button>
+      </div>
+      <div class="boot-body">
+        <div data-boot-log></div>
+        <div class="boot-progress-wrap">
+          <div class="boot-progress-label">
+            <span>Loading workspace environment...</span>
+            <span data-boot-pct>0%</span>
+          </div>
+          <div class="boot-progress-bar">
+            <div class="boot-progress-fill" data-boot-fill></div>
+          </div>
         </div>
-    </header>
+      </div>
+    </div>
+  </div>
 
-    <section id="projects">
-        <div class="container">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <i data-feather="lock"></i>
-                    <h3>Keylogger</h3>
-                    <span class="tag">Python</span>
-                    <p>A lightweight keylogger built with Python that captures and stores user keystrokes securely.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="wifi"></i>
-                    <h3>Nmap Automation Script</h3>
-                    <span class="tag">Python</span>
-                    <p>Python-based script that automates Nmap scans for quick and efficient network reconnaissance.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="coffee"></i>
-                    <h3>Canteen Web App</h3>
-                    <span class="tag">Node.js</span>
-                    <span class="tag">SQLite</span>
-                    <p>A college-focused canteen management system with menu display, order placement, and billing.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="video"></i>
-                    <h3>AI Video Editor</h3>
-                    <span class="tag">Python</span>
-                    <span class="tag">OpenCV</span>
-                    <p>A video editing assistant using AI to detect highlights and cut footage automatically.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="mic"></i>
-                    <h3>Jarvis</h3>
-                    <span class="tag">Python</span>
-                    <p>A custom-built virtual assistant that performs system commands and responds to voice commands.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="cpu"></i>
-                    <h3>Arduino Robot</h3>
-                    <span class="tag">Arduino</span>
-                    <span class="tag">C++</span>
-                    <p>A simple robot built using Arduino with motor and sensor integration.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="activity"></i>
-                    <h3>Non-Invasive Glucose Meter</h3>
-                    <span class="tag">Concept</span>
-                    <p>A research project exploring needle-free glucose monitoring using light sensors.</p>
-                </div>
-                <div class="project-card">
-                    <i data-feather="database"></i>
-                    <h3>SQL Injection Vulnerability App</h3>
-                    <span class="tag">Web</span>
-                    <span class="tag">Security</span>
-                    <p>A purposely vulnerable app used to understand SQL injection attacks and defenses.</p>
-                </div>
-            </div>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-logo">
+        <span class="brand-dot pulse-dot"></span>
+        <span>KETAN.DEV</span>
+      </a>
+
+      <nav class="nav-links" data-nav-links aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./projects.html" class="nav-link">Projects</a>
+        <a href="./experience.html" class="nav-link">Experience</a>
+        <a href="./skills.html" class="nav-link">Skills</a>
+        <a href="./achievements.html" class="nav-link">Achievements</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-open-terminal title="Open interactive terminal (Ctrl+K)">&gt;_ Shell</button>
+        <button type="button" class="icon-btn" data-theme-toggle>☾ DARK</button>
+        <button type="button" class="icon-btn mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with 3D Network Visualization -->
+    <section class="hero">
+      <div id="hero-3d-container" class="hero-canvas-wrap" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="terminal-label">
+            <span class="prompt-user">root@ketan:~$</span>
+            <span data-typing-cmd="whoami">whoami</span><span class="cursor-blink" aria-hidden="true"></span>
+          </div>
+          <h1 class="hero-title">Ketan Kochhar.</h1>
+          <p class="hero-role">Cybersecurity &amp; Network Security Enthusiast</p>
+          <p class="hero-intro">
+            I'm a Computer Science and Cyber Security undergraduate passionate about network security, Linux, cybersecurity, infrastructure automation and software development. I enjoy exploring how systems work internally, building practical solutions, and understanding how to make the internet safer.
+          </p>
+
+          <div class="hero-actions">
+            <a href="./projects.html" class="btn btn-primary">View Projects →</a>
+            <a href="./experience.html" class="btn btn-secondary">Explore Experience</a>
+            <a href="./assets/resume/ketan-kochhar-resume.html" class="btn btn-ghost">Resume / CV</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/ketankochhar" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/ketan-kochhar-0a9582324/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://tryhackme.com/p/KetanKochhar" target="_blank" rel="noopener">TryHackMe ↗</a>
+            <a href="https://ccs.iith.ac.in/people/ketan-kochhar" target="_blank" rel="noopener">IIT Hyderabad CCS ↗</a>
+          </div>
         </div>
+
+        <!-- Technical Status Panel -->
+        <aside class="status-panel" aria-label="Technical profile summary">
+          <div class="panel-header">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <span>sys_status.conf</span>
+          </div>
+          <div class="status-body">
+            <div class="status-row">
+              <span class="status-key">Current Focus</span>
+              <span class="status-val">Network Security, Linux Internals, VPN Architecture &amp; Infra Automation</span>
+            </div>
+            <div class="status-row">
+              <span class="status-key">Technical Interests</span>
+              <span class="status-val">Cybersecurity, Packet Routing, Ethical Hacking, Systems Engineering</span>
+            </div>
+            <div class="status-row">
+              <span class="status-key">Location</span>
+              <span class="status-val">Ahmedabad, Gujarat, India</span>
+            </div>
+            <div class="status-row">
+              <span class="status-key">Education</span>
+              <span class="status-val">B.Tech CSE (Cyber Security) — Silver Oak University (CGPA: 9.19)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
     </section>
 
-    <section id="skills">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3>Programming Languages</h3>
-                    <div class="skills-grid">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">C++</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Tools & Frameworks</h3>
-                    <div class="skills-grid">
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">SQLite</span>
-                        <span class="skill-tag">Arduino</span>
-                        <span class="skill-tag">Nmap</span>
-                        <span class="skill-tag">Git</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Domains & Interests</h3>
-                    <div class="skills-grid">
-                        <span class="skill-tag">Web Development</span>
-                        <span class="skill-tag">Cybersecurity</span>
-                        <span class="skill-tag">Ethical Hacking</span>
-                        <span class="skill-tag">Automation</span>
-                        <span class="skill-tag">AI</span>
-                        <span class="skill-tag">Networking</span>
-                    </div>
-                </div>
-            </div>
+    <!-- Interactive Terminal Section -->
+    <section class="section-compact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> ./interactive-shell.sh</div>
+          <h2>Interactive Workspace Terminal</h2>
+          <p class="section-subtitle">Query portfolio data, inspect GitHub repositories, or jump directly to any case study. Press <kbd class="mono text-accent">Ctrl+K</kbd> from any page to open the shell.</p>
         </div>
+
+        <div class="terminal-shell reveal" data-terminal-instance>
+          <div class="terminal-topbar">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <span class="terminal-title">ketan-sh — bash (interactive)</span>
+            <button type="button" class="boot-skip-btn" data-term-cmd="replay-boot">Replay Boot</button>
+          </div>
+          <div class="terminal-output" data-term-output>
+            <div class="term-entry">
+              <div class="term-response">Welcome to <strong>KetanOS</strong>. Type <code>help</code> to see available commands, or click any quick command below.</div>
+            </div>
+          </div>
+          <div class="term-input-row">
+            <span class="term-prompt">root@ketan:~$</span>
+            <input type="text" class="term-input" data-term-input placeholder="Try: whoami, projects, experience, neofetch, github, open custom-vpn..." autocomplete="off" spellcheck="false" />
+          </div>
+          <div class="term-suggestions">
+            <button type="button" class="term-chip" data-term-cmd="whoami">whoami</button>
+            <button type="button" class="term-chip" data-term-cmd="projects">projects</button>
+            <button type="button" class="term-chip" data-term-cmd="experience">experience</button>
+            <button type="button" class="term-chip" data-term-cmd="skills">skills</button>
+            <button type="button" class="term-chip" data-term-cmd="neofetch">neofetch</button>
+            <button type="button" class="term-chip" data-term-cmd="github">github</button>
+            <button type="button" class="term-chip" data-term-cmd="contact">contact</button>
+            <button type="button" class="term-chip" data-term-cmd="clear">clear</button>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="contact">
-        <div class="container">
-            <h2>Contact</h2>
-            <div class="contact-links">
-                <a href="mailto:gmketan@gmail.com" class="contact-item">
-                    <i data-feather="mail"></i>
-                    <span>gmketan@gmail.com</span>
-                </a>
-                <a href="https://github.com/KetanKochhar" target="_blank" class="contact-item">
-                    <i data-feather="github"></i>
-                    <span>GitHub</span>
-                </a>
-                <a href="https://tryhackme.com/p/KetanKochhar" target="_blank" class="contact-item">
-                    <i data-feather="shield"></i>
-                    <span>TryHackMe</span>
-                </a>
-                <a href="https://linkedin.com/in/ketan-kochhar-0a9582324" target="_blank" class="contact-item">
-                    <i data-feather="linkedin"></i>
-                    <span>LinkedIn</span>
-                </a>
-            </div>
+    <!-- Featured Projects -->
+    <section class="section">
+      <div class="container">
+        <div class="flex-between section-header reveal">
+          <div>
+            <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> ls -la ./projects/featured</div>
+            <h2>Featured Projects &amp; R&amp;D</h2>
+            <p class="section-subtitle">Hands-on engineering across Linux kernel internals, custom VPN architecture, network automation, and full-stack development.</p>
+          </div>
+          <a href="./projects.html" class="btn btn-secondary">All Projects →</a>
         </div>
+
+        <div id="featured-projects-grid" class="grid-2">
+          <p class="mono">Loading featured projects...</p>
+        </div>
+      </div>
     </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2024 Ketan Kochhar. All rights reserved.</p>
+    <!-- IIT Hyderabad Internship Highlight -->
+    <section class="section-compact">
+      <div class="container">
+        <div class="card reveal" style="border-color: var(--border-accent);">
+          <div class="card-meta">
+            <span class="tag tag-green">VERIFIED RESEARCH INTERNSHIP</span>
+            <span>IIT Hyderabad · 2 Months</span>
+          </div>
+          <div class="grid-2" style="align-items:center;">
+            <div>
+              <h2>Centre for Cryptography and Cybersecurity (CCS), IIT Hyderabad</h2>
+              <p class="mt-2">
+                Completed a two-month internship under the mentorship of <strong>Prof. Bheemarjuna Reddy Tamma</strong> within the ISEA / CSE programme context at Indian Institute of Technology Hyderabad. Listed under <em>Past Members</em> on the official CCS portal.
+              </p>
+              <div class="hero-actions mt-3" style="margin-bottom:0;">
+                <a href="./experience.html" class="btn btn-primary btn-sm">View Experience Details →</a>
+                <a href="https://ccs.iith.ac.in/people/ketan-kochhar" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Official CCS Profile ↗</a>
+              </div>
+            </div>
+            <div class="arch-box" style="margin:0;">organization : IIT Hyderabad (CCS)
+programme    : ISEA / CSE
+role         : Intern (Past Member)
+mentor       : Prof. Bheemarjuna Reddy Tamma
+duration     : Two Months
+bootcamp     : 1st Place — 5G Security Bootcamp (Mar 2026)</div>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <script src="main.js"></script>
+    <!-- Skills, Education & Achievements Summary -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="card-meta">
+              <span class="tag tag-green">TECHNICAL STACK</span>
+              <span>skills.html</span>
+            </div>
+            <h3>Core Capabilities</h3>
+            <p class="mt-1">Python, C/C++, JavaScript, Linux networking, Nmap, NetBox, Ansible, AWX, Docker, Node.js, and SQLite.</p>
+            <div class="mt-3">
+              <a href="./skills.html" class="mono">Explore Skill Matrix →</a>
+            </div>
+          </div>
+
+          <div class="card reveal reveal-delay-1">
+            <div class="card-meta">
+              <span class="tag tag-green">ACADEMICS</span>
+              <span>CGPA 9.19</span>
+            </div>
+            <h3>Silver Oak University</h3>
+            <p class="mt-1">B.Tech in Computer Science and Engineering (Cyber Security). Undergraduate student based in Ahmedabad, Gujarat.</p>
+            <div class="mt-3">
+              <a href="./about.html" class="mono">Read Biography →</a>
+            </div>
+          </div>
+
+          <div class="card reveal reveal-delay-2">
+            <div class="card-meta">
+              <span class="tag tag-green">MILESTONES</span>
+              <span>achievements.html</span>
+            </div>
+            <h3>Verified Achievements</h3>
+            <p class="mt-1">1st Position at IIT Hyderabad 5G Security Bootcamp (March 2026), IIT-H CCS Internship, and CEH beginner-level learning.</p>
+            <div class="mt-3">
+              <a href="./achievements.html" class="mono">View Achievements →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section-compact">
+      <div class="container">
+        <div class="card reveal flex-between" style="border-color: var(--border-accent);">
+          <div>
+            <div class="terminal-label"><span class="prompt-user">root@ketan:~$</span> ./connect.sh</div>
+            <h2>Let's Connect</h2>
+            <p class="mt-1">Open to cybersecurity engineering roles, network security research, and technical collaborations.</p>
+          </div>
+          <div class="hero-actions" style="margin-bottom:0;">
+            <a href="./contact.html" class="btn btn-primary">Contact Me →</a>
+            <a href="mailto:gmketan@gmail.com" class="btn btn-secondary">gmketan@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./index.html" class="brand-logo"><span class="brand-dot"></span><span>KETAN.DEV</span></a>
+          <p class="mt-2">Cybersecurity &amp; Network Security portfolio of Ketan Kochhar — B.Tech CSE (Cyber Security), Silver Oak University, Ahmedabad.</p>
+        </div>
+        <div>
+          <div class="footer-heading">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./projects.html">Projects</a></li>
+            <li><a href="./experience.html">Experience</a></li>
+            <li><a href="./skills.html">Skills</a></li>
+            <li><a href="./achievements.html">Achievements</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Verified Profiles</div>
+          <ul class="footer-links">
+            <li><a href="mailto:gmketan@gmail.com">gmketan@gmail.com</a></li>
+            <li><a href="https://github.com/ketankochhar" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/ketan-kochhar-0a9582324/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://tryhackme.com/p/KetanKochhar" target="_blank" rel="noopener">TryHackMe</a></li>
+            <li><a href="https://ccs.iith.ac.in/people/ketan-kochhar" target="_blank" rel="noopener">IIT Hyderabad CCS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Ketan Kochhar.</span>
+        <span>Press Ctrl+K for Interactive Shell</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">↑</button>
+
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/three/hero-scene.js"></script>
+</body>
 </html>
